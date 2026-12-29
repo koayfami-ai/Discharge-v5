@@ -6794,7 +6794,7 @@ with tab6:
 
         with col_plan_b:
 
-            st.markdown("### 📋 Ward Round Management 
+            st.markdown("### 📋 Ward Round Management")
         st.caption("2) Circulatory & CVS (Inotropes & MAP):")
         
         sel_plan_ino_action = st.selectbox("Inotropic Support Action", ["Keep Same", "Up", "Reduce", "Off"], key="sel_plan_ino_action")
