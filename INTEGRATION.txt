@@ -1,0 +1,9 @@
+In your existing tab_w2 POCUS section, replace only the Lung POCUS and Vascular/IVC VExUS blocks with:
+from pocus_visual import render_lus, render_vexus
+render_lus()
+st.divider()
+render_vexus()
+
+Keep all bundled files beside your app .py file. Install dependencies using pip install -r requirements_pocus.txt
+Visual in this file was generated with Microsoft Copilot.
+Prototype requires clinical review and UI testing before patient use.
